@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>AI Summary</title>
+    <link rel="stylesheet" href="styles/tailwind.css" />
+  </head>
+  <body class="min-w-[500px] min-h-[300px] bg-gray-50 text-gray-900 p-4">
+    <h2 class="text-xl font-semibold text-gray-800">AI Summary</h2>
+
+    <div class="options flex gap-2 mb-4">
+      <select id="summary-type" class="border border-gray-300 bg-white text-gray-900 rounded px-2 py-1 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+        <option value="brief">Brief Summary</option>
+        <option value="detailed">Detailed Summary</option>
+        <option value="bullets">Bullet Points</option>
+      </select>
+      <button id="summarize" class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-2 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500">Summarize This Page</button>
+      <button id="copy-btn" class="bg-gray-700 hover:bg-gray-800 text-white px-3 py-2 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-gray-600">Copy Summary</button>
+    </div>
+
+    <div id="result" class="mt-3 border border-gray-200 bg-white rounded p-4 min-h-[150px] max-h-[400px] overflow-y-auto whitespace-pre-wrap leading-7 shadow-sm transition-opacity duration-300 [text-align:justify]">
+      Select a summary type and click 'Summarize This Page' to generate a
+      summary.
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

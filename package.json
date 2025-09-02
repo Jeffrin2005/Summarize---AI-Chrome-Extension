@@ -1,0 +1,13 @@
+{
+  "name": "chrome-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension with Tailwind CSS",
+  "scripts": {
+    "build:tailwind": "tailwindcss -i ./src/tailwind.css -o ./styles/tailwind.css --minify",
+    "dev:tailwind": "tailwindcss -i ./src/tailwind.css -o ./styles/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
